@@ -1,4 +1,4 @@
-# FortniteAI
+
 # FORTLAND AI
 
 **A Fortnite competitive drop-planning and landing-analysis tool.**
