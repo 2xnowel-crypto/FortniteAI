@@ -86,4 +86,4 @@ Map data and physics values should be verified before competitive use. Missing e
 
 FORTLAND AI is an independent community project and is not affiliated with, endorsed by, or sponsored by Epic Games.
 
-**FORTLAND AI — by Chux, with Chochi tweaks.**
+**FORTLAND AI — by Chux & Chochi tweaks.**
